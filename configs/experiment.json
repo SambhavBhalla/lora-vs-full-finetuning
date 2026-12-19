@@ -1,0 +1,16 @@
+{
+  "model_name": "distilbert-base-uncased",
+  "data_dir": "data/processed/imdb",
+  "output_dir": "results/runs",
+  "epochs": 3,
+  "batch_size": 8,
+  "learning_rate": 0.00002,
+  "lora_learning_rate": 0.0003,
+  "weight_decay": 0.01,
+  "warmup_fraction": 0.1,
+  "lora_rank": 8,
+  "lora_alpha": 16,
+  "lora_dropout": 0.1,
+  "lora_target_modules": ["q_lin", "v_lin"],
+  "seed": 42
+}

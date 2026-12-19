@@ -1,3 +1,5 @@
-datasets==3.3.2
-transformers==5.10.0
-torch==2.10.0
+datasets>=3.3.2
+matplotlib>=3.9.0
+peft>=0.13.0
+torch>=2.6.0
+transformers>=4.44.0,<6.0

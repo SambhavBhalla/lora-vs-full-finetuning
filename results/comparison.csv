@@ -1,0 +1,1 @@
+run_id,method,model_name,seed,train_examples,validation_examples,test_examples,epochs,trainable_parameters,total_parameters,trainable_percent,validation_accuracy,test_accuracy,training_time_seconds
