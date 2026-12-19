@@ -1,0 +1,11 @@
+{
+  "dataset_name": "stanfordnlp/imdb",
+  "model_name": "distilbert-base-uncased",
+  "validation_fraction": 0.1,
+  "train_samples": 2000,
+  "validation_samples": 500,
+  "test_samples": 500,
+  "max_length": 256,
+  "seed": 42,
+  "output_dir": "data/processed/imdb"
+}
